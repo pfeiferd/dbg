@@ -10,7 +10,9 @@ Engine im Schwesterordner `../site-gen`.
 mvn package
 ```
 
-Das Ergebnis liegt in `target/website/`. Anschauen z. B. mit
+Das Ergebnis liegt in `target/website/`. Zum Anschauen `target/website/index.html` direkt im
+Browser öffnen – ein Webserver ist nicht nötig. Nur Seiten mit interaktiven SQL-Blöcken
+brauchen einen (Browser laden WebAssembly nicht über `file://`), z. B.
 
 ```bash
 cd target/website && python3 -m http.server 8080
